@@ -24,7 +24,7 @@ const Portfolio = () => {
   const downloadResume = () => {
     const link = document.createElement('a');
    // link.href = 'data:text/plain;charset=utf-8,' + encodeURIComponent('Kiran Gangurde Resume - Download would be implemented with actual PDF file');
-    link.href = "https://drive.google.com/file/d/1XWzLSoGBLrroyUi9ZvzUOxSETp6lKOzZ/view?usp=drive_link"
+    link.href = "https://drive.google.com/file/d/1fZ_lPd_UxQIqG31SFieeMswHo1yH2ex1/view?usp=sharing"
     link.download = 'Kiran_Gangurde_Resume.pdf';
     link.click();
   };
